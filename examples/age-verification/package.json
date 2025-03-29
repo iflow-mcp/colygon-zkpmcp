@@ -1,0 +1,19 @@
+{
+  "name": "age-verification",
+  "version": "1.0.0",
+  "description": "ZK proof for age verification",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "zk",
+    "circom",
+    "age-verification"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "circomlib": "^2.0.5"
+  }
+}
