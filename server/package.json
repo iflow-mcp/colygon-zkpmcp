@@ -1,8 +1,11 @@
 {
-  "name": "zkproof-server",
+  "name": "@iflow-mcp/colygon-zkproof-server",
   "version": "1.0.0",
   "description": "MCP server for ZK proofs",
   "main": "build/index.js",
+  "bin": {
+    "iflow-mcp-colygon-zkproof-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && chmod +x build/index.js",
     "start": "node build/index.js",
